@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #040914;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% -10%, rgba(0, 194, 255, 0.14), transparent 60%),
+      radial-gradient(ellipse 65% 45% at 85% 5%, rgba(29, 78, 216, 0.18), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 50% 100%, rgba(14, 165, 233, 0.08), transparent 65%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', Inter, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-navy-900/65 backdrop-blur-xl border border-electric-400/15 shadow-glass rounded-2xl;
+  }
+
+  .glass-panel-hover {
+    @apply glass-panel transition-all duration-300 hover:border-electric-400/40 hover:bg-navy-850/75 hover:shadow-glow;
+  }
+
+  .glass-input {
+    @apply w-full bg-navy-950/70 border border-electric-400/20 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-electric-400 focus:ring-2 focus:ring-electric-500/20 transition-all;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-medium text-sm text-white bg-gradient-to-r from-electric-600 via-blue-600 to-electric-500 hover:from-electric-500 hover:to-electric-400 shadow-glow hover:shadow-glow-strong transition-all duration-200 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-medium text-sm text-slate-100 bg-navy-800/75 hover:bg-navy-700/80 border border-electric-400/25 hover:border-electric-400/50 transition-all duration-200 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl font-medium text-sm text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-200;
+  }
+
+  .rail-grid-bg {
+    background-size: 42px 42px;
+    background-image:
+      linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #040914;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+/* Animated route dashed line */
+.route-pulse-line {
+  stroke-dasharray: 8 10;
+  animation: dashFlow 18s linear infinite;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
