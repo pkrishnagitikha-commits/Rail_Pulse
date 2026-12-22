@@ -1,0 +1,24 @@
+{
+  "rows": 20,
+  "features": [
+    "train_type",
+    "origin",
+    "destination",
+    "weather",
+    "track_condition",
+    "departure_hour",
+    "halt_minutes",
+    "distance_km",
+    "day_of_week",
+    "congestion_level",
+    "passenger_load_pct"
+  ],
+  "target": "delay_minutes",
+  "holdout_test_size": 4,
+  "holdout_mae_minutes": 13.81,
+  "holdout_rmse_minutes": 15.05,
+  "holdout_r2": 0.092,
+  "cv_5fold_mae_mean_minutes": 6.64,
+  "cv_5fold_mae_std_minutes": 3.7,
+  "note": "Trained on a compact 20-train demo CSV; expect wider variance than production data."
+}

@@ -1,0 +1,21 @@
+train_number,train_name,train_type,origin,destination,scheduled_departure,scheduled_arrival,departure_hour,halt_minutes,distance_km,day_of_week,weather,congestion_level,track_condition,passenger_load_pct,delay_minutes
+12951,Mumbai Tejas Rajdhani,High-Speed,MMCT,NDLS,17:00,08:32,17,22,1384,0,Clear,2,Good,92,4
+12952,New Delhi Tejas Rajdhani,High-Speed,NDLS,MMCT,16:55,08:35,16,20,1384,1,Clear,2,Good,94,3
+12002,Bhopal Shatabdi Express,High-Speed,NDLS,BPL,06:00,14:40,6,12,707,2,Clear,1,Good,84,2
+12001,New Delhi Shatabdi,High-Speed,BPL,NDLS,15:10,23:50,15,12,707,3,Clear,2,Good,86,5
+12627,Karnataka Superfast,Superfast,NGP,NDLS,15:20,09:00,15,28,1095,4,Rain,4,Maintenance,90,34
+12628,Karnataka Return SF,Superfast,NDLS,NGP,20:20,13:35,20,30,1095,5,Fog,4,Good,88,28
+12138,Punjab Mail Express,Express,NDLS,MMCT,05:10,07:35,5,45,1542,6,Fog,3,Maintenance,91,31
+12137,Punjab Mail North,Express,MMCT,NDLS,19:35,21:40,19,42,1542,0,Rain,4,Good,89,26
+12264,Nizamuddin Duronto,High-Speed,NDLS,MMCT,11:00,02:55,11,10,1384,1,Clear,2,Good,82,6
+12263,Mumbai Central Duronto,High-Speed,MMCT,NDLS,11:20,03:20,11,10,1384,2,Clear,2,Good,80,5
+12410,Gondwana Express,Superfast,NDLS,NGP,15:05,08:15,15,26,1095,3,Rain,3,Good,85,18
+12409,Gondwana Return Exp,Superfast,NGP,NDLS,09:40,03:10,9,24,1095,4,Clear,2,Good,78,9
+12192,Agra Intercity Express,Intercity,NDLS,AGC,07:15,09:45,7,8,188,5,Fog,3,Good,76,16
+12191,New Delhi Intercity,Intercity,AGC,NDLS,17:30,20:10,17,8,188,6,Clear,3,Good,83,10
+12156,Bhopal Express,Superfast,BPL,AGC,22:45,06:10,22,16,519,0,Fog,2,Good,79,14
+12155,Agra Bhopal Express,Superfast,AGC,BPL,08:15,15:50,8,18,519,1,Rain,3,Maintenance,82,25
+12289,Nagpur Mumbai Mail,Sleeper,NGP,MMCT,20:10,09:30,20,35,837,2,Storm,5,Restricted,95,52
+12290,Mumbai Nagpur Express,Sleeper,MMCT,NGP,19:50,09:05,19,32,837,3,Rain,4,Restricted,93,41
+12160,Bhopal Nagpur Intercity,Intercity,BPL,NGP,06:30,12:55,6,14,390,4,Clear,1,Good,71,3
+12159,Nagpur Bhopal Express,Express,NGP,BPL,14:15,20:55,14,20,390,5,Storm,5,Maintenance,87,45
